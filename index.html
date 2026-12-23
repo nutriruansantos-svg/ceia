@@ -54,6 +54,8 @@ h2{font-family:var(--display);font-weight:600;font-size:36px;line-height:1.1;mar
 .btn:hover{background:var(--olive)}
 .note{border-top:1px solid var(--rule);margin-top:56px;padding:28px 0 56px;display:grid;grid-template-columns:1fr 1fr;gap:56px;font-size:14px;color:var(--olive);line-height:1.6}
 .note p{margin:0}
+.author{display:flex;gap:20px;align-items:flex-start}
+.author img{width:120px;height:160px;object-fit:cover;border-radius:12px;flex:none}
 .sign{color:var(--ink);font-weight:400}
 
 @media (max-width:820px){
@@ -106,7 +108,12 @@ a:focus-visible{outline:2px solid var(--clay);outline-offset:4px}
   </section>
 
   <footer class="note">
-    <p class="sign">Ruan Santos · Nutricionista · CRN 25164 · @ruan_nut</p>
+    <div class="author">
+      <img src="ruan.jpg" alt="Foto de Ruan Santos, nutricionista" width="120" height="160">
+      <div>
+        <p class="sign">Ruan Santos · Nutricionista · CRN 25164 · @ruan_nut</p>
+      </div>
+    </div>
     <p>Material autoral de distribuição gratuita. É permitido compartilhar o arquivo na íntegra, sem alterações e com os créditos. É proibida a venda ou a alteração sem autorização do autor (Lei nº 9.610/1998).</p>
   </footer>
 </div>
